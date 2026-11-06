@@ -33,8 +33,8 @@ The experiments include the following models:
 
 ## Repository Structure
 
-- `Dataset/`: Evaluation reviews and expert labels.
-- `src/`: Python scripts for LLM classification and explanation evaluation.
+- `ExpertLabeled`: Evaluation reviews and expert labels.
+- `LLM_Zero_SHOT_Classification`: Python scripts for LLM classification and explanation evaluation.
 
 
 ## Running the Experiments
