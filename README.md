@@ -34,14 +34,14 @@ The experiments include the following models:
 ## Repository Structure
 
 - `ExpertLabeled`: Evaluation reviews and expert labels.
-- `LLM_Zero_SHOT_Classification`: Python scripts for LLM classification and explanation evaluation.
+- `zero_shot_classification_github`: Python scripts for LLM classification and explanation evaluation.
 
 
 ## Running the Experiments
 
 The main experimental notebook is:
 
-`LLM_Zero_Shot_Classification.ipynb`
+`zero_shot_classification_github.ipynb`
 
 
 ## Reproducibility
